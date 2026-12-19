@@ -16812,7 +16812,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/librcmask.so",
             ],
             shared_libs: [
-                "libdisplaydebug",
                 "libc++",
                 "libc",
                 "libm",
